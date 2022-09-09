@@ -1,0 +1,45 @@
+= [ Portfolio ] 📔
+
+== Synthèse de stage (première année) 📖
+
+=== Sommaire
+
+=== 1. L'entreprise
+==== ‎ ‎ 1.1 Présentation de l'entreprise
+==== ‎ ‎ 1.2 L'informatique dans l'organisation
+===== ‎ ‎ ‎ ‎ 1.2.1 Le système informatique
+====== ‎ ‎ ‎ ‎ ‎ 1.2.1.1 La composante matérielle
+====== ‎ ‎ ‎ ‎ ‎ 1.2.1.2 La composante logicielle
+====== ‎ ‎ ‎ ‎ ‎ 1.2.1.3 La composante humaine
+===== ‎ ‎ ‎ ‎ 1.2.2 Le système d'information
+=== 2. Les situations de stage
+==== ‎ ‎ 2.1 Machine lente au démarrage et sur la session
+==== ‎ ‎ 2.2 Déplacement sur site pour monter des NAS
+==== ‎ ‎ 2.3 Machine qui ne s'allume plus (problème composant)
+==== ‎ ‎ 2.4 Installation d'une nouvelle machine d'un client professionnel
+==== ‎ ‎ 2.5 Montage d'une machine pour un professionnel
+=== 3. Conclusion
+=== 4. Annexes
+==== ‎ ‎ 4.1 Procédure d'installation d'une nouvelle machine
+
+== L'entreprise
+=== 1.1 Présentation de l'entreprise
+
+e-Progest Informatique est une société à responsabilité limitée fondée le 2 avril 2002 dotée d'un capital social de 30 000 euros. Son siège social se situe au 28 rue de chambry, 02000 aulnois-sous-laon.
+
+L'entreprise exerce une activité de conseil en systèmes et logiciels informatiques.
+
+On y retrouve une dizaine de salariés pour un chiffre d'affaires s'élevant à 236 700€ en 2012.
+
+Plusieurs interventions sont effectuées par semaine que ce soit pour des particuliers ou des professionnels. Il en va de même quant aux commandes cependant je ne pourrai pas donner de chiffres exacts.
+
+=== L'informatique dans l'organisation
+==== Le système informatique
+===== La composante matérielle
+
+L'entreprise peut être divisée en trois grands pôles soient le pôle développement, le pôle gestion et le pôle maintenance. Tous réunis on y retrouve au total 12 postes de travail et plus précisément 9 bureaux. Chaque poste est doté d'une unité centrale et non d'ordinateur portable.
+
+Un NAS (serveur de stockage en réseau) est utilisé pour facilité le stockage des données ainsi que la communication de celles-ci entre tous les postes de travail de l'entreprise. La connexion réseau se fait par câble RJ45 et chaque poste reçoit la fibre avec un débit avoisinant les 900mb.
+
+Les 9 postes sur bureau sont affectés à un utilisateur propre dans l'entreprise tandis que les 3 autres restants peuvent être utilisés pas n'importe qui (même s'ils sont majoritairement utilisés dans le pôle de maintenance)
+
