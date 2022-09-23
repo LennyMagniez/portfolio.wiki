@@ -80,6 +80,7 @@ Cela m'a permis d'apprendre à diagnostiquer de manière simple une machine à l
 ==== 2.2 Déplacement sur site pour monter des NAS
 
 Ce déplacement a duré environ 3 heures; Il était important car nous devions installer deux NAS pour l'un des plus gros client en contrat de maintenant avec l'entreprise.
+
 * Commande du matériel
 * Rendez - vous sur site
 * Pose des NAS
@@ -92,21 +93,25 @@ Une fois le matériel reçu nous avons dû le charger dans la voiture de service
 C'est l'un des cas qui peut devenir rapidement chronophage suivant le problème. On peut partir d'un simple problème de disque ou de Windows endommagé jusqu'à un composant endommagé. Pour la résolution la plus simple du problème il est possible d'envisager 1 à 2 jours de travail mais pour la plus complexe il peut se passer au minimum une semaine. 
 
 Solution 1 :
+
 * Démonter le disque dur
 * Le brancher à un poste de l'atelier
 * Lancer un diagnostic du disque
 * Si le disque n'est pas endommagé, le problème vient d'ailleurs
 
 Solution 2 (si la précédente n'a pas fonctionnée) : 
+
 * Retirer les barrettes de RAM
 * Tester avec des barrettes atelier fonctionnelles 
 * Voir si le problème persiste
 
 Solution 3 (si la précédente n'a pas fonctionnée) : 
+
 * Prendre une alimentation fonctionnelle
 * Faire le test
 
 Solution 4 (si la précédente n'a pas fonctionnée) : 
+
 * Faire des tests croisés entre le matériel fonctionnel et non fonctionnel
 
 Dans ce cas l'un des câbles SATA reliant le SSD du client était endommagé. Nous avons donc dû choisir la solution 4 afin de pouvoir trouver la cause du problème. Dans un premier temps nous pensé à un problème du disque du client car il n'était pas reconnu sur les machines atelier mais après quelques tests supplémentaire il était enfin reconnu ce qui veut dire qu'il a été un minimum endommagé mais restait néanmoins fonctionnel. Par la suite nous avons testé avec une autre alimentation et la machine s'allumait de nouveau correctement malgré un message d'avertissement dû au disque endommagé du client. Nous avons donc pensé à une alimentation endommagée également mais nous avons continué les tests pour être sûr du diagnostic que nous allions rendre au client. Et c'est seulement plus d'une semaine voir deux après le dépôt de la machine et des tests supplémentaires que nous avons trouvé l'origine du problème qui était un des câbles SATA de la machine du client qui était endommagé. Nous avons donc pu conclure avec un devis pour le client incluant un nouveau câble SATA, un nouveau SSD et les autres coûts tel que le montage. Grâce à cette situation j'ai appris ce qu'était de faire des tests croisés et qu'il ne faut pas s'arrêter à la première conclusion que l'on peut se faire d'un problème car quand on creuse un peu plus loin il est possible de trouver d'autres réponses.
@@ -114,6 +119,7 @@ Dans ce cas l'un des câbles SATA reliant le SSD du client était endommagé. No
 === 2.4 Installation d'une nouvelle machine d'un client professionnel
 
 L'installation d'une nouvelle machine d'un client professionnel reste assez rapide spécialement si celui-ci est en contrat de maintenance avec l'entreprise. Il est envisageable de compter 1 à 2 jours entre la réception du matériel et que la machine soit prête à l'envoi.
+
 * Réception du matériel et étiquetage
 * Installation de la machine
 * Dépôt où toutes les machines sont prêtes
