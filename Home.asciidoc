@@ -41,5 +41,31 @@ L'entreprise peut être divisée en trois grands pôles soient le pôle dévelop
 
 Un NAS (serveur de stockage en réseau) est utilisé pour facilité le stockage des données ainsi que la communication de celles-ci entre tous les postes de travail de l'entreprise. La connexion réseau se fait par câble RJ45 et chaque poste reçoit la fibre avec un débit avoisinant les 900mb.
 
-Les 9 postes sur bureau sont affectés à un utilisateur propre dans l'entreprise tandis que les 3 autres restants peuvent être utilisés pas n'importe qui (même s'ils sont majoritairement utilisés dans le pôle de maintenance)
+Les 9 postes sur bureau sont affectés à un utilisateur propre dans l'entreprise tandis que les 3 autres restants peuvent être utilisés pas n'importe qui (même s'ils sont majoritairement utilisés dans le pôle de maintenance).
+
+===== La composante logicielle
+
+Windows 10 Professionnel sera utilisé sur la majorité des ordinateurs de l'entreprise bien que certains soient sous certaines version de Linux (manjaro par exemple) ayant des fonctionnalité que Windows n'offre pas. La suite Adobe ou encore Microsoft office sont également essentielles à la bonne mise en place de charte graphique ou plus globalement de travaux visuels, de simple traitement de texte ou également de saisi de données. Ayant passé ma période de stage uniquement dans le pôle de maintenance mes dire seront donc basés majoritairement sur celui-ci. Les principaux logiciels utilisés sont HDTune, VMT, MemTest ou bien BurnInTest.
+
+Pour en citer d'autres je rajouterie CrystalDiskInfo, BeyondCompare, Malwarebytes etc. Tous ces logiciels permettent en majorité de diagnostiquer une machine sur le plan logiciel ou matériel ce qui donnera davantage de détails sur certains problèmes qu'une machine peut rencontrer. On trouvera également des logicielles aidant aux analyses antivirales.
+
+De mes connaissances le pôle développement et gestion utilisent la suite adobe comme citée précédemment mais aussi Wordpress, Drupal, Magento ou Prestashop.
+
+Quelques logiciels Google également utilisés : Gsuite, Analytics, MyBusiness, Adwords.
+
+Certaines données concernant les client sont conservées dans l'intranet ce qui permet à tout le monde en quelques clics d'accéder à l'avancement même de la prise en charge d'une machine ainsi que les actions effectuées sur celle-ci.
+
+===== La composante humaine
+
+Dans l'entreprise il y a l'employeur, deux développeur, une comptable, une commerciale et trois trois techniciens chacun ayant un rôle important à jouer pour veiller au bon fonctionnement de l'entreprise.
+
+=== 2 Les situations de stage
+
+==== 2.1 La prise en charge d'un cas de ce genre peut prendre 1 à 3 jours avant d'être totalement ermin. Le client aimerait donc pouvoir récupérer sa machine plus fluide.
+
+Solution 1 : 
+
+* Démontage du disque dur puis récupération de ses données
+* Copie des données sur un disque plus performant
+* Remontage du disque sur la machine du client
 
