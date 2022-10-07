@@ -63,7 +63,7 @@ Dans l'entreprise il y a l'employeur, deux développeur, une comptable, une comm
 
 ==== 2.1 Machine lente au démarrage et sur la session 
 
-La prise en charge d'un cas de ce genre peut prendre 1 à 3 jours avant d'être totalement ermin. Le client aimerait donc pouvoir récupérer sa machine plus fluide.
+La prise en charge d'un cas de ce genre peut prendre 1 à 3 jours avant d'être totalement terminée. Le client aimerait donc pouvoir récupérer sa machine plus fluide.
 
 Solution 1 : 
 
@@ -71,7 +71,7 @@ Solution 1 :
 * Copie des données sur un disque plus performant
 * Remontage du disque sur la machine du client
 
-La solution retenue sera la seule et unique, celle la plus rapide et simple d'exécution pour éviter de faire attendre le client plusieurs jours. La réalisation est simple.
+La solution retenue sera la seule et unique, c'est la plus rapide et simple d'exécution pour éviter de faire attendre le client plusieurs jours. La réalisation est simple.
 
 La première chose à faire est toujours d'étiqueter la machine et ses accessoire avec son numéro de fiche correspondant et puis tout mettre dans une case prévue à cet effet dans le but de pouvoir retrouver le poste du client rapidement et d'avoir une meilleure organisation ce qui sera un grand gain de temps. Une fois cela fait un diagnostic doit toujours être lancé pour essayer de repérer quelconques autres problèmes que le client n'aurait pas lui-même remarqué. Utilisation de HD Tune pour la santé du disque dur, VMT pour la carte graphique et le processeur ou encore MemTest pour la RAM. Si c'est un PC Portable toujours effectuer un BurnInTest pour savoir si la batterie est endommagée. Une fois le diagnostic rendu il est temps de pouvoir travailler sur la machine. Il faut donc la démonter pour extraire le disque. A la suite de cela il faudra lancer un clone du disque dur original du client vers un tout nouveau disque SSD afin de garder toutes les données du client. A la suite de cette opération le disque sera remonté dans sa machine et celle-ci devrait refonctionner correctement si tout s'est bien passé. De nouveaux, quelques tests seront à faire pour s'assurer que la machine n'a pas été détériorée entre temps lorsqu'elle a été manipulée. Une fois ceci fait la machine peut être mise à l'endroit où toutes les machines prêtes à être remises aux clients sont avec sa facture.
 
@@ -127,4 +127,22 @@ L'installation d'une nouvelle machine d'un client professionnel reste assez rapi
 Une fois le matériel reçu il est important de vérifier si aucun ne manque. Si tout est correcte il est d'ores et déjà possible de l'étiqueter grâce à une étiqueteuse. Lorsque tout est en ordre, il est possible de se lancer sur l'installation de la nouvelle machine. Pour ne manquer aucune étape, l'entreprise possède une fiche de procédure pour se rappeler de chaque étape à suivre lors de l'installation. Il faut renommer la machine ainsi que le nom de l'utilisateur et ajouter un compte administrateur au nom de l'entreprise. Grâce à un petit programme qu'il suffit de lancer, toutes les applications dont nous avons besoin vont s'installer automatiquement telles que les moteurs de recherches, 7zip, VLC. D'autres applications telles que Bitdefender ou la suite Office qu'il faut configurer suivant la demande du client peuvent être à installer. Quelque chose d'important à ne pas oublier également est de vérifier si tous les logiciels ainsi que Windows possèdent la dernière mise à jour  disponible afin de renforcer la sécurité et le bon fonctionnement. S'il faut ajouter une suite Office ou un antivirus Bitdefender les données du client seront stockées sur le NAS de l'entreprise dans un fichier Excel. Dans cette situation que j'ai eu l'occasion d'affronter plus d'une fois lors de ma période de stage j'ai apprécié voir comment l'entreprise faisait pour stocker les données des client et les manipulations à effectuer pour configurer correctement la machine du client. Un autre exemple était de lancer chaque application au préalable dans le but d'accepter le CLUF et d'autres potentiels messages pour que le client n'est pas à s'en préoccuper pour éviter qu'il perde du temps.
 
 === 2.5 Montage d'une machine pour un professionnel
+
+Le montage d’une machine peut prendre environ 1 à plusieurs jours suivant la charge de travail dans l’entreprise. 
+
+* Recevoir les composants demandés
+* Faire l'inventaire des composants
+* Monter la machine
+
+Une fois les composants reçus il faut vérifier s’il n’en manque aucun. Une fois cela fait le montage de la machine va pouvoir commencer. On commence donc par retirer les caches pour pouvoir y insérer le lecteur de disque et celui où l’on peut brancher des périphériques en USB ainsi que des cartes SD. Après que cette étape est réalisée il est possible de commencer à monter la carte mère puis l’alimentation. Il ne faudra pas négliger le câble management car s’il est négligé cela pourrait donner une image moins professionnelle de l’entreprise. Il ne reste qu’en suite à monter le reste des composants en faisant bien attention aux plus fragiles tel que le processeur. Une fois le montage terminé il faut poursuivre par l’installation (comme vu précédemment) et lorsque tout est correct la machine peut être remis sur site directement dans l’entreprise qui en a fait la commande. Cette situation m’a permis d’apprendre à mon avis l’une des bases de l’informatique qui est de savoir monter une machine de A à Z (bien que j’avais déjà quelques notions). 
+
+=== Conclusion
+
+Cette période de stage m’a ouvert les yeux sur d’autres possibilités de métiers dans le secteur de l’informatique et de la voie professionnelle que je souhaite emprunter. En l’espace d’un mois j’ai pu acquérir énormément de savoir et de compétences que je n’aurai pas forcément obtenus de par mon expérience personnelle ou les cours dispensés par ma formation. J’ai réussi à m’intégrer rapidement au sein de l’entreprise grâce à mon attitude montrant ma détermination à travailler et aider l’entreprise du mieux que je pouvais avec les compétences que je possédais. Ce stage était une opportunité que je ne pouvais me permettre de laisser passer, alors j’ai travaillé chaque jour, posé des questions chaque jour que ce soit sur le métier, les tâches à effectuer, la vie dans l’entreprise, en ayant pour seul objectif de ressortir de ce stage heureux avec de nouvelles compétences, un nouveau savoir ainsi qu’une détermination à réussir ma seconde année de formation. 
+Malgré ma détermination de bien faire durant ce stage j’ai pu rencontrer une difficulté majeure qui est en soit commune à une majorité d’étudiants : le contact avec le client.
+Je suis rarement allé au contact d’un client pour une seule et bonne raison. Mon manque d’expérience et de compétences et aussi une légère timidité. Je ne me voyais pas prendre la requête d’un client et ne pas être capable d’apporter de réponses à celle-ci. Je pense qu’avec plus d’expérience et de compétences je serais à même de pouvoir surmonter cette difficulté et m’améliorer.
+Au final j’aurai appris énormément de choses qui me seront utiles dans ma vie professionnelle et selon le métier que je choisirai. Comme cité dans les premières lignes de cette conclusion je me sens dorénavant plus certain que la voie empruntée dans le domaine de l’informatique est la bonne.
+
+
+
 
